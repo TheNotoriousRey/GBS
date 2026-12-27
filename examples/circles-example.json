@@ -1,0 +1,17 @@
+{
+  "type": "circles",
+  "seed": 67890,
+  "width": 1080,
+  "height": 1080,
+  "fps": 30,
+  "duration": 8,
+  "backgroundColor": "#101018",
+  "palette": "abstract",
+  "distribution": "concentric",
+  "rings": 8,
+  "count": 10,
+  "pulse": 0.25,
+  "rotation": 2,
+  "strokeWeight": 1.5,
+  "loop": true
+}

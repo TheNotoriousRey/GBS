@@ -1,0 +1,52 @@
+{
+  "soft-geometry": {
+    "type": "circles",
+    "backgroundColor": "#ece7df",
+    "palette": "soft",
+    "distribution": "grid",
+    "count": 28,
+    "pulse": 0.3,
+    "strokeWeight": 1.6,
+    "fillCells": true,
+    "opacity": 0.75
+  },
+  "abstract-grid": {
+    "type": "grid",
+    "backgroundColor": "#161622",
+    "palette": "abstract",
+    "columns": 14,
+    "rows": 8,
+    "spacing": 10,
+    "lineWeight": 1.2,
+    "cellMode": "both",
+    "sizeVariation": 0.6,
+    "driftSpeed": 1.4,
+    "warp": 0.2,
+    "opacity": 0.9
+  },
+  "concentric-circles": {
+    "type": "circles",
+    "backgroundColor": "#101018",
+    "palette": "abstract",
+    "distribution": "concentric",
+    "rings": 9,
+    "count": 10,
+    "pulse": 0.24,
+    "rotation": 2,
+    "strokeWeight": 1.5,
+    "opacity": 0.9
+  },
+  "organic-flow": {
+    "type": "waves",
+    "backgroundColor": "#0e1518",
+    "palette": "cool",
+    "lines": 36,
+    "layers": 3,
+    "frequency": 2.2,
+    "waveHeight": 55,
+    "phaseSpeed": 1,
+    "noiseWarp": 0.75,
+    "lineWeight": 1.1,
+    "opacity": 0.7
+  }
+}

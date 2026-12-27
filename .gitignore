@@ -1,0 +1,12 @@
+idea.md
+plan.md
+node_modules/
+output/
+.env
+.env.*
+*.log
+*.mp4
+*.gif
+*.png
+.DS_Store
+Thumbs.db

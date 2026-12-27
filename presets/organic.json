@@ -1,0 +1,103 @@
+{
+  "particle-drift": {
+    "type": "particles",
+    "backgroundColor": "#0d0d14",
+    "palette": "abstract",
+    "count": 140,
+    "particleSize": 3,
+    "orbit": 48,
+    "trail": 6,
+    "attraction": 0.2,
+    "noiseDrift": 0.35,
+    "connectDistance": 70,
+    "opacity": 0.8
+  },
+  "soft-constellation": {
+    "type": "particles",
+    "backgroundColor": "#f2efe9",
+    "palette": "soft",
+    "count": 90,
+    "particleSize": 4,
+    "orbit": 30,
+    "trail": 0,
+    "attraction": 0.1,
+    "noiseDrift": 0.2,
+    "connectDistance": 95,
+    "opacity": 0.65
+  },
+  "organic-flow-field": {
+    "type": "flowField",
+    "backgroundColor": "#0e1116",
+    "palette": "cool",
+    "streamlines": 90,
+    "steps": 42,
+    "stepSize": 9,
+    "fieldScale": 0.0022,
+    "curl": 1.8,
+    "lineWeight": 1.1,
+    "fade": 0.75,
+    "opacity": 0.75
+  },
+  "linear-flow": {
+    "type": "flowField",
+    "backgroundColor": "#f3f1ec",
+    "palette": "light-minimal",
+    "streamlines": 120,
+    "steps": 28,
+    "stepSize": 11,
+    "fieldScale": 0.0015,
+    "curl": 0.9,
+    "lineWeight": 1,
+    "fade": 0.6,
+    "opacity": 0.6
+  },
+  "modular-polygons": {
+    "type": "geometricPatterns",
+    "backgroundColor": "#111118",
+    "palette": "abstract",
+    "shape": "hexagon",
+    "tilesX": 8,
+    "tilesY": 5,
+    "symmetry": 2,
+    "rotationSpeed": 1,
+    "sizeVariation": 0.4,
+    "lineWeight": 1.4,
+    "opacity": 0.85
+  },
+  "triangle-tessellation": {
+    "type": "geometricPatterns",
+    "backgroundColor": "#efece5",
+    "palette": "soft",
+    "shape": "triangle",
+    "tilesX": 10,
+    "tilesY": 6,
+    "symmetry": 3,
+    "rotationSpeed": 1,
+    "sizeVariation": 0.3,
+    "lineWeight": 1.2,
+    "fillCells": true,
+    "opacity": 0.7
+  },
+  "noise-horizon": {
+    "type": "noiseBackground",
+    "backgroundColor": "#101014",
+    "palette": "abstract",
+    "cellSize": 18,
+    "texture": 0.55,
+    "blobs": 7,
+    "gradientAngle": 35,
+    "contrast": 1.1,
+    "opacity": 0.8
+  },
+  "soft-gradient-texture": {
+    "type": "noiseBackground",
+    "backgroundColor": "#f0ece4",
+    "palette": "soft",
+    "cellSize": 24,
+    "texture": 0.35,
+    "blobs": 5,
+    "gradientAngle": 120,
+    "contrast": 0.8,
+    "opacity": 0.7
+  }
+}

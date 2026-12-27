@@ -1,0 +1,18 @@
+{
+  "type": "grid",
+  "seed": 12345,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 6,
+  "backgroundColor": "#101014",
+  "palette": "monochrome",
+  "columns": 20,
+  "rows": 11,
+  "spacing": 8,
+  "lineWeight": 1,
+  "cellMode": "both",
+  "sizeVariation": 0.4,
+  "driftSpeed": 1,
+  "loop": true
+}

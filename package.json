@@ -1,0 +1,19 @@
+{
+  "name": "generative-background-studio",
+  "version": "1.0.0",
+  "description": "CLI determinista para generar fondos animados minimalistas y procedurales",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "generate": "node bin/gbs.js generate",
+    "batch": "node bin/gbs.js batch",
+    "test": "node --test test/*.test.js",
+    "lint": "node scripts/lint.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

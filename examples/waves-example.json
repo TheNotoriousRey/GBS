@@ -1,0 +1,18 @@
+{
+  "type": "waves",
+  "seed": 48291,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 10,
+  "backgroundColor": "#0e1518",
+  "palette": "cool",
+  "lines": 34,
+  "layers": 3,
+  "frequency": 2,
+  "waveHeight": 65,
+  "phaseSpeed": 1,
+  "noiseWarp": 0.4,
+  "lineWeight": 1.2,
+  "loop": true
+}
